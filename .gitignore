@@ -1,0 +1,26 @@
+.next
+node_modules
+.env
+.env.local
+.env.development.local
+.env.production.local
+dist
+out
+coverage
+*.log
+.sanity
+tsconfig.tsbuildinfo
+dev-*.log
+browser-dev-server.log
+
+# Unrelated local artifacts not part of this Next.js project
+/rivaacrafts/
+/rivaacrafts.zip
+/about.html
+/contact.html
+/index.html
+/product.html
+/shop.html
+/style.css
+/main.js
+/qa/

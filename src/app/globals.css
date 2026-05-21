@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", "Satoshi", "Neue Montreal", system-ui, sans-serif;
+  --font-display: "Instrument Serif", "Canela", Georgia, serif;
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #f7f2e9;
+  scroll-padding-top: 96px;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    linear-gradient(135deg, rgba(251, 250, 246, 0.98), rgba(247, 242, 233, 0.92)),
+    #f7f2e9;
+  color: #191817;
+  font-family: var(--font-sans);
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.dark body,
+.dark html {
+  background: #11100f;
+  color: #fbfaf6;
+}
+
+::selection {
+  background: rgba(54, 95, 80, 0.22);
+  color: #191817;
+}
+
+.dark ::selection {
+  background: rgba(199, 171, 119, 0.24);
+  color: #fbfaf6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.section-pad {
+  padding: 5.5rem 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding: 9rem 1.5rem;
+  }
+}
+
+.section-shell {
+  margin-inline: auto;
+  max-width: 80rem;
+}
+
+.luxury-surface {
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-surface::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.2) 42%, transparent 64%),
+    linear-gradient(180deg, rgba(54, 95, 80, 0.05), transparent 44%);
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+
+.luxury-surface:hover::before {
+  opacity: 1;
+}
+
+.field-focus {
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease;
+}
+
+.field-focus:focus-within {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+  .section-shell {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "projectName": "dr-shankar-desai-brand-site",
+  "primaryFramework": "Next.js",
+  "language": "TypeScript",
+  "styling": "Tailwind CSS",
+  "cms": "Sanity with local fallback content",
+  "deploymentTarget": "Vercel",
+  "primaryRoutes": [
+    "/",
+    "/about",
+    "/expertise",
+    "/laser-scar-solutions",
+    "/research-publications",
+    "/patient-experience",
+    "/clinics-consultation",
+    "/insights",
+    "/faq",
+    "/contact"
+  ],
+  "criticalApiRoutes": ["/api/appointment"],
+  "machineReadability": {
+    "sourceRoot": "src",
+    "docsRoot": "docs",
+    "testsRoot": "tests",
+    "scriptsRoot": "scripts"
+  }
+}
