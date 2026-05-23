@@ -23,7 +23,7 @@ export default function AboutPage() {
         description="This is not a resume page. It is a personal professional portrait of a senior dermatologist whose practice is grounded in diagnosis, restraint, education, and continuity of care."
       />
 
-      <section className="section-pad bg-pearl dark:bg-graphite">
+      <section className="section-pad bg-ivory">
         <div className="section-shell grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <SectionHeading
             eyebrow="Professional identity"
@@ -51,12 +51,12 @@ export default function AboutPage() {
               const Icon = item.icon;
               return (
                 <ScrollReveal key={item.title}>
-                  <div className="border-t border-graphite/10 py-6 dark:border-pearl/10">
-                    <Icon className="size-5 text-emerald dark:text-champagne" />
-                    <h3 className="mt-5 text-2xl font-medium text-graphite dark:text-pearl">
+                  <div className="border-t border-charcoal/10 py-6">
+                    <Icon className="size-5 text-gold" />
+                    <h3 className="mt-5 text-2xl font-medium text-charcoal">
                       {item.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-7 text-graphite/62 dark:text-pearl/62">
+                    <p className="mt-3 text-sm leading-7 text-charcoal/62">
                       {item.text}
                     </p>
                   </div>
@@ -67,7 +67,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-pad bg-ivory dark:bg-[#141312]">
+      <section className="section-pad bg-ivory">
         <div className="section-shell">
           <SectionHeading
             eyebrow="Care approach"
@@ -77,14 +77,14 @@ export default function AboutPage() {
           <div className="mt-14 grid gap-4 lg:grid-cols-3">
             {philosophyPillars.map((pillar, index) => (
               <ScrollReveal key={pillar.title} delay={index * 0.04}>
-                <div className="min-h-[300px] border border-graphite/10 bg-pearl/66 p-7 shadow-glass backdrop-blur-xl dark:border-pearl/10 dark:bg-pearl/7">
-                  <span className="text-xs uppercase tracking-[0.24em] text-emerald/70 dark:text-champagne/70">
+                <div className="min-h-[300px] border border-charcoal/10 bg-ivory p-7 shadow-glass backdrop-blur-xl">
+                  <span className="text-xs uppercase tracking-[0.24em] text-gold/70">
                     0{index + 1}
                   </span>
-                  <h3 className="mt-8 text-2xl font-medium text-graphite dark:text-pearl">
+                  <h3 className="mt-8 text-2xl font-medium text-charcoal">
                     {pillar.title}
                   </h3>
-                  <p className="mt-4 text-sm leading-7 text-graphite/62 dark:text-pearl/62">
+                  <p className="mt-4 text-sm leading-7 text-charcoal/62">
                     {pillar.text}
                   </p>
                 </div>
@@ -94,7 +94,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-pad bg-pearl dark:bg-graphite">
+      <section className="section-pad bg-ivory">
         <div className="section-shell">
           <SectionHeading
             eyebrow="Milestones"
@@ -107,19 +107,19 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section-pad bg-graphite text-pearl dark:bg-[#0f0f0e]">
+      <section className="section-pad bg-charcoal text-ivory">
         <div className="section-shell grid gap-12 lg:grid-cols-[0.95fr_1.05fr]">
           <SectionHeading
             eyebrow="Memberships"
             title="Connected to dermatology's professional community."
             body="Professional memberships reflect a long-running commitment to dermatology, leprology, patient care, and specialist exchange."
-            className="[&_h2]:text-pearl [&_div]:text-pearl/62"
+            className="[&_h2]:text-ivory [&_div]:text-ivory/62"
           />
           <div className="grid gap-3">
             {memberships.map((membership) => (
               <div
                 key={membership}
-                className="border border-pearl/10 bg-pearl/8 p-5 text-sm leading-7 text-pearl/72 backdrop-blur-xl"
+                className="border border-gold/20 bg-gold/5 p-5 text-sm leading-7 text-ivory/72 backdrop-blur-xl"
               >
                 {membership}
               </div>

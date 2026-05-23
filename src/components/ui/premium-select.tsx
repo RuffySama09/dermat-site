@@ -120,15 +120,15 @@ export function PremiumSelect({
         onClick={() => setOpen((current) => !current)}
         onKeyDown={handleKeyDown}
         className={cn(
-          "group flex h-12 w-full items-center justify-between gap-3 rounded-lg border border-graphite/10 bg-pearl/68 px-4 text-left text-sm text-graphite shadow-sm outline-none backdrop-blur-xl transition focus:border-emerald/40 focus:ring-4 focus:ring-emerald/10 dark:border-pearl/10 dark:bg-pearl/7 dark:text-pearl",
-          open && "border-emerald/40 ring-4 ring-emerald/10"
+          "group flex h-12 w-full items-center justify-between gap-3 rounded-lg border border-charcoal/10 bg-ivory/68 px-4 text-left text-sm text-charcoal shadow-sm outline-none backdrop-blur-xl transition focus:border-gold/40 focus:ring-4 focus:ring-gold/10",
+          open && "border-gold/40 ring-4 ring-gold/10"
         )}
       >
         <span className="truncate">{selected.label}</span>
         <ChevronDown
           className={cn(
-            "size-4 shrink-0 text-graphite/42 transition duration-300 dark:text-pearl/42",
-            open && "rotate-180 text-emerald dark:text-champagne"
+            "size-4 shrink-0 text-charcoal/42 transition duration-300",
+            open && "rotate-180 text-gold"
           )}
         />
       </button>
@@ -143,7 +143,7 @@ export function PremiumSelect({
             animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
             exit={{ opacity: 0, y: 8, scale: 0.98, filter: "blur(8px)" }}
             transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute left-0 right-0 top-[calc(100%+0.5rem)] z-[70] max-h-72 overflow-auto rounded-lg border border-graphite/10 bg-pearl/96 p-1 shadow-premium backdrop-blur-2xl dark:border-pearl/10 dark:bg-graphite/96"
+            className="absolute left-0 right-0 top-[calc(100%+0.5rem)] z-[70] max-h-72 overflow-auto rounded-lg border border-charcoal/10 bg-ivory/96 p-1 shadow-premium backdrop-blur-2xl"
           >
             {options.map((option, index) => {
               const isSelected = option.value === selected.value;
@@ -163,8 +163,8 @@ export function PremiumSelect({
                     className={cn(
                       "flex min-h-11 w-full items-center justify-between gap-3 rounded-md px-3 py-2 text-left text-sm transition",
                       isActive
-                        ? "bg-emerald/10 text-emerald dark:bg-champagne/10 dark:text-champagne"
-                        : "text-graphite/70 hover:bg-graphite/5 dark:text-pearl/70 dark:hover:bg-pearl/8"
+                        ? "bg-gold/10 text-gold"
+                        : "text-charcoal/70 hover:bg-charcoal/5"
                     )}
                   >
                     <span className="leading-5">{option.label}</span>

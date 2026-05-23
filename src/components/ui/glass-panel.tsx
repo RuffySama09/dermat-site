@@ -15,9 +15,9 @@ export function GlassPanel({
       className={cn(
         "relative overflow-hidden rounded-lg border shadow-glass backdrop-blur-2xl transition duration-300",
         tone === "light" &&
-          "border-graphite/10 bg-pearl/68 text-graphite dark:border-pearl/10 dark:bg-pearl/7 dark:text-pearl",
+          "border-charcoal/10 bg-ivory/68 text-charcoal",
         tone === "dark" &&
-          "border-pearl/10 bg-graphite/70 text-pearl shadow-[0_28px_90px_rgba(0,0,0,0.24)]",
+          "border-gold/10 bg-charcoal/70 text-ivory shadow-[0_28px_90px_rgba(0,0,0,0.24)]",
         className
       )}
       {...props}

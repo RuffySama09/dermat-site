@@ -23,7 +23,10 @@ export function StatCounter({ value, suffix = "", label }: StatCounterProps) {
   }, [inView, motionValue, value]);
 
   useEffect(() => {
-    return spring.on("change", (latest) => setDisplay(Math.round(latest)));
+    const unsubscribe = spring.on("change", (latest) => {
+      setDisplay(Math.round(latest));
+    });
+    return unsubscribe;
   }, [spring]);
 
   return (
@@ -32,13 +35,13 @@ export function StatCounter({ value, suffix = "", label }: StatCounterProps) {
       initial={{ opacity: 0, y: 18 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      className="border-l border-graphite/12 pl-5 dark:border-pearl/12"
+      className="border-l border-gold/20 pl-5"
     >
-      <div className="font-display text-5xl text-graphite dark:text-pearl">
+      <div className="font-display text-5xl text-charcoal">
         {display}
         {suffix}
       </div>
-      <p className="mt-2 text-xs uppercase tracking-[0.2em] text-graphite/45 dark:text-pearl/45">
+      <p className="mt-2 text-xs uppercase tracking-[0.2em] text-charcoal/45">
         {label}
       </p>
     </motion.div>

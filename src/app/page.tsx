@@ -23,7 +23,7 @@ export default function HomePage() {
       <JsonLd data={[physicianSchema(), localBusinessSchema(), websiteSchema()]} />
       <CinematicHero />
 
-      <section className="section-pad bg-pearl dark:bg-graphite">
+      <section className="section-pad bg-ivory">
         <div className="section-shell grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-end">
           <ScrollReveal>
             <SectionHeading
@@ -35,14 +35,14 @@ export default function HomePage() {
           <div className="grid gap-4">
             {philosophyPillars.map((pillar, index) => (
               <ScrollReveal key={pillar.title} delay={index * 0.05}>
-                <div className="border-t border-graphite/10 py-6 dark:border-pearl/10">
-                  <p className="text-xs uppercase tracking-[0.24em] text-emerald/72 dark:text-champagne/72">
+                <div className="border-t border-charcoal/10 py-6">
+                  <p className="text-xs uppercase tracking-[0.24em] text-gold/72">
                     0{index + 1}
                   </p>
-                  <h3 className="mt-4 text-2xl font-medium text-graphite dark:text-pearl">
+                  <h3 className="mt-4 text-2xl font-medium text-charcoal">
                     {pillar.title}
                   </h3>
-                  <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite/62 dark:text-pearl/62">
+                  <p className="mt-3 max-w-2xl text-sm leading-7 text-charcoal/62">
                     {pillar.text}
                   </p>
                 </div>
@@ -52,10 +52,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad relative overflow-hidden bg-ivory dark:bg-[#141312]">
+      <section className="section-pad relative overflow-hidden bg-ivory">
         <div
           aria-hidden="true"
-          className="absolute inset-0 opacity-[0.18] dark:opacity-[0.12]"
+          className="absolute inset-0 opacity-[0.08]"
           style={{
             backgroundImage: "url('/assets/skin-topography.svg')",
             backgroundSize: "960px",
@@ -69,7 +69,7 @@ export default function HomePage() {
               title="A precise treatment vocabulary for complex skin."
               body="Explore dermatology, laser, surgical, pigmentation, scar, acne, infection, and vitiligo care through a diagnostic lens."
             />
-            <Button asChild variant="secondary">
+            <Button asChild variant="secondary" className="border-charcoal/20 text-charcoal hover:bg-charcoal/5">
               <Link href="/expertise">
                 View all expertise
                 <ArrowUpRight className="size-4" />
@@ -82,7 +82,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad bg-pearl dark:bg-graphite">
+      <section className="section-pad bg-ivory">
         <div className="section-shell">
           <SectionHeading
             eyebrow="Career journey"
@@ -96,14 +96,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad bg-graphite text-pearl dark:bg-[#0f0f0e]">
+      <section className="section-pad bg-charcoal text-ivory">
         <div className="section-shell">
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
             <SectionHeading
               eyebrow="Patient experience"
               title="Trust is built in the quiet details."
               body="Accurate diagnosis, personal attention, multilingual care, and low-friction consultation pathways shape the experience."
-              className="[&_h2]:text-pearl [&_div]:text-pearl/62"
+              className="[&_h2]:text-ivory [&_div]:text-ivory/62"
             />
             <div className="grid gap-4 sm:grid-cols-3">
               {[
@@ -115,9 +115,9 @@ export default function HomePage() {
                 return (
                   <div
                     key={item.label}
-                    className="border border-pearl/10 bg-pearl/8 p-6 backdrop-blur-xl"
+                    className="border border-gold/20 bg-gold/5 p-6 backdrop-blur-xl"
                   >
-                    <Icon className="size-6 text-champagne" />
+                    <Icon className="size-6 text-gold" />
                     <p className="mt-8 text-lg font-medium">{item.label}</p>
                   </div>
                 );
@@ -130,7 +130,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad bg-ivory dark:bg-[#141312]">
+      <section className="section-pad bg-ivory">
         <div className="section-shell">
           <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
@@ -138,7 +138,7 @@ export default function HomePage() {
               title="Clear thinking for skin health."
               body="A premium editorial system for patient education around skin science, procedures, prevention, and recovery."
             />
-            <Button asChild variant="secondary">
+            <Button asChild variant="secondary" className="border-charcoal/20 text-charcoal hover:bg-charcoal/5">
               <Link href="/insights">
                 Read insights
                 <ArrowUpRight className="size-4" />
@@ -153,13 +153,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section-pad bg-pearl dark:bg-graphite">
+      <section className="section-pad bg-ivory">
         <div className="section-shell">
           <div className="mb-12 max-w-2xl">
-            <p className="text-xs uppercase tracking-[0.28em] text-emerald/70 dark:text-champagne/70">
+            <p className="text-xs uppercase tracking-[0.28em] text-gold/70">
               Appointment
             </p>
-            <h2 className="mt-4 font-display text-5xl leading-none text-graphite dark:text-pearl">
+            <h2 className="mt-4 font-display text-5xl leading-none text-charcoal">
               Request a consultation with {siteConfig.doctor.name}.
             </h2>
           </div>

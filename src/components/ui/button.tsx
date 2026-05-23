@@ -6,18 +6,18 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "group/button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full text-sm font-medium tracking-[0.01em] transition-all duration-300 will-change-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald/40 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50",
+  "group/button inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full text-sm font-medium tracking-[0.01em] transition-all duration-300 will-change-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/40 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         primary:
-          "bg-graphite px-6 py-3 text-pearl shadow-premium hover:-translate-y-0.5 hover:bg-emerald dark:bg-pearl dark:text-graphite dark:hover:bg-champagne",
+          "bg-charcoal px-6 py-3 text-ivory shadow-premium hover:-translate-y-0.5 hover:bg-gold",
         secondary:
-          "border border-graphite/12 bg-pearl/70 px-6 py-3 text-graphite backdrop-blur-xl hover:-translate-y-0.5 hover:border-emerald/30 hover:bg-pearl dark:border-pearl/12 dark:bg-pearl/8 dark:text-pearl dark:hover:bg-pearl/14",
+          "border border-charcoal/12 bg-ivory/70 px-6 py-3 text-charcoal backdrop-blur-xl hover:-translate-y-0.5 hover:border-gold/30 hover:bg-ivory",
         ghost:
-          "px-4 py-2 text-graphite/78 hover:bg-graphite/5 dark:text-pearl/78 dark:hover:bg-pearl/8",
+          "px-4 py-2 text-charcoal/78 hover:bg-charcoal/5",
         icon:
-          "size-11 border border-graphite/10 bg-pearl/70 p-0 text-graphite backdrop-blur-xl hover:border-emerald/30 hover:bg-pearl dark:border-pearl/12 dark:bg-pearl/8 dark:text-pearl"
+          "size-11 border border-charcoal/10 bg-ivory/70 p-0 text-charcoal backdrop-blur-xl hover:border-gold/30 hover:bg-ivory"
       },
       size: {
         default: "",

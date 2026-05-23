@@ -36,7 +36,7 @@ export function GsapLightfield() {
         <span
           key={index}
           data-lightfield-line
-          className="absolute h-px origin-left bg-gradient-to-r from-transparent via-graphite/18 to-transparent dark:via-pearl/18"
+          className="absolute h-px origin-left bg-gradient-to-r from-transparent via-gold/18 to-transparent"
           style={{
             left: `${index * 8 - 10}%`,
             top: `${18 + index * 5}%`,

@@ -1,15 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --font-sans: "Inter", "Satoshi", "Neue Montreal", system-ui, sans-serif;
-  --font-display: "Instrument Serif", "Canela", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
   color-scheme: light;
-}
-
-:root.dark {
-  color-scheme: dark;
 }
 
 * {
@@ -18,65 +16,29 @@
 
 html {
   min-height: 100%;
-  background: #f7f2e9;
+  background: #FAF9F6;
   scroll-padding-top: 96px;
 }
 
 body {
   min-height: 100%;
   margin: 0;
-  background:
-    linear-gradient(135deg, rgba(251, 250, 246, 0.98), rgba(247, 242, 233, 0.92)),
-    #f7f2e9;
-  color: #191817;
+  background-color: #FAF9F6;
+  color: #1A1A1A;
   font-family: var(--font-sans);
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
-.dark body,
-.dark html {
-  background: #11100f;
-  color: #fbfaf6;
-}
-
 ::selection {
-  background: rgba(54, 95, 80, 0.22);
-  color: #191817;
-}
-
-.dark ::selection {
-  background: rgba(199, 171, 119, 0.24);
-  color: #fbfaf6;
+  background: rgba(201, 168, 76, 0.2);
+  color: #1A1A1A;
 }
 
 a {
   color: inherit;
   text-decoration: none;
-}
-
-img,
-svg {
-  max-width: 100%;
-}
-
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: 0.001ms !important;
-  }
 }
 
 .text-balance {
@@ -87,56 +49,53 @@ select {
   text-wrap: pretty;
 }
 
-.section-pad {
-  padding: 5.5rem 1.25rem;
-}
-
-@media (min-width: 768px) {
-  .section-pad {
-    padding: 9rem 1.5rem;
-  }
-}
-
-.section-shell {
-  margin-inline: auto;
-  max-width: 80rem;
-}
-
-.luxury-surface {
-  position: relative;
-  overflow: hidden;
-}
-
-.luxury-surface::before {
-  content: "";
-  position: absolute;
-  inset: 0;
+/* Custom Cursor */
+.custom-cursor {
+  width: 20px;
+  height: 20px;
+  background: #C9A84C;
+  border-radius: 50%;
+  position: fixed;
   pointer-events: none;
-  background:
-    linear-gradient(115deg, transparent 0%, rgba(255, 255, 255, 0.2) 42%, transparent 64%),
-    linear-gradient(180deg, rgba(54, 95, 80, 0.05), transparent 44%);
-  opacity: 0;
-  transition: opacity 500ms ease;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transition: transform 0.1s ease;
 }
 
-.luxury-surface:hover::before {
-  opacity: 1;
+/* Glass Effect */
+.glass-nav {
+  background: rgba(250, 249, 246, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(26, 26, 26, 0.05);
 }
 
-.field-focus {
-  transition:
-    transform 220ms ease,
-    box-shadow 220ms ease,
-    border-color 220ms ease,
-    background-color 220ms ease;
+/* Grain Texture Overlay */
+.grain-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.03;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
 }
 
-.field-focus:focus-within {
-  transform: translateY(-1px);
+/* Shimmer Effect */
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(201, 168, 76, 0) 0%,
+    rgba(201, 168, 76, 0.2) 50%,
+    rgba(201, 168, 76, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
 }
 
-@media (max-width: 640px) {
-  .section-shell {
-    max-width: 100%;
-  }
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
 }

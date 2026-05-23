@@ -73,22 +73,22 @@ export function BookingForm() {
       id="appointment-form"
       className="grid gap-8 lg:grid-cols-[0.78fr_1.22fr]"
     >
-      <div className="rounded-lg bg-graphite p-7 text-pearl dark:bg-pearl dark:text-graphite">
-        <CalendarCheck className="size-8 text-champagne dark:text-emerald" />
+      <div className="rounded-lg bg-charcoal p-7 text-ivory">
+        <CalendarCheck className="size-8 text-gold" />
         <h3 className="mt-8 font-display text-4xl leading-none">
           Request a consultation
         </h3>
-        <p className="mt-5 text-sm leading-7 text-pearl/64 dark:text-graphite/64">
+        <p className="mt-5 text-sm leading-7 text-ivory/64">
           Primary location: Manipal Hospitals, Malleshwaram. Consultation hours:
           Monday to Saturday, 10:00 AM - 07:00 PM.
         </p>
-        <div className="mt-8 rounded-lg border border-pearl/12 p-5 text-sm leading-7 dark:border-graphite/10">
+        <div className="mt-8 rounded-lg border border-gold/20 p-5 text-sm leading-7">
           {siteConfig.contact.address}
         </div>
         <Button
           asChild
           variant="secondary"
-          className="mt-6 border-pearl/14 bg-pearl/8 text-pearl hover:bg-pearl/14 dark:border-graphite/10 dark:bg-graphite/5 dark:text-graphite"
+          className="mt-6 border-gold/30 bg-gold/10 text-ivory hover:bg-gold/20"
         >
           <a href={whatsappHref || "#appointment-form"}>
             <MessageCircle className="size-4" />
@@ -149,11 +149,11 @@ export function BookingForm() {
         </div>
 
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <Button type="submit" size="lg" disabled={isSubmitting}>
+          <Button type="submit" size="lg" disabled={isSubmitting} className="bg-gold text-ivory hover:bg-gold/90">
             <Send className="size-4" />
             {isSubmitting ? "Sending" : "Send request"}
           </Button>
-          <p className="text-xs leading-6 text-graphite/48 dark:text-pearl/48">
+          <p className="text-xs leading-6 text-charcoal/48">
             Final appointment timing is confirmed by the clinic before visiting.
           </p>
         </div>
@@ -164,7 +164,7 @@ export function BookingForm() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 8 }}
-              className="rounded-lg border border-emerald/20 bg-emerald/10 px-4 py-3 text-sm font-medium text-emerald dark:border-champagne/20 dark:bg-champagne/10 dark:text-champagne"
+              className="rounded-lg border border-sage/20 bg-sage/10 px-4 py-3 text-sm font-medium text-sage"
             >
               Appointment request received. Please keep your phone available for
               confirmation.
@@ -175,7 +175,7 @@ export function BookingForm() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 8 }}
-              className="rounded-lg border border-clay/20 bg-clay/10 px-4 py-3 text-sm font-medium text-clay dark:border-champagne/20 dark:bg-champagne/10 dark:text-champagne"
+              className="rounded-lg border border-gold/20 bg-gold/10 px-4 py-3 text-sm font-medium text-gold"
             >
               {error}
             </motion.div>
